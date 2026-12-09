@@ -1,0 +1,4 @@
+[
+  {"name": "ATM", "kind": "banking", "box": [0.10, 0.30, 0.35, 1.00], "min_seconds": 15},
+  {"name": "Recycling bins", "kind": "recycling", "box": [0.65, 0.40, 0.95, 1.00], "min_seconds": 5}
+]
